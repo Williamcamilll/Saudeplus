@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Saude+ Farmacia">
+  <defs>
+    <linearGradient id="brand-bg" x1="10" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f2a44"/>
+      <stop offset="0.58" stop-color="#1f5f8b"/>
+      <stop offset="1" stop-color="#187e70"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#brand-bg)"/>
+  <path d="M28 13a4 4 0 0 1 4 4v8h8a4 4 0 1 1 0 8h-8v8a4 4 0 1 1-8 0v-8h-8a4 4 0 1 1 0-8h8v-8a4 4 0 0 1 4-4Z" fill="#fff"/>
+  <g transform="rotate(-34 44 46)">
+    <rect x="33" y="40" width="23" height="12" rx="6" fill="#eefaf7"/>
+    <path d="M44.5 40v12" stroke="#2fae8f" stroke-width="3"/>
+    <path d="M44.5 40h5.5a6 6 0 0 1 0 12h-5.5Z" fill="#2fae8f"/>
+  </g>
+  <circle cx="49" cy="15" r="4" fill="#55d6b8"/>
+</svg>

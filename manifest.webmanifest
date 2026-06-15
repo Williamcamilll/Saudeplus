@@ -1,0 +1,57 @@
+{
+  "id": "./",
+  "name": "Saúde+ Farmácia | Gestão Inteligente",
+  "short_name": "Saúde+",
+  "description": "Gestão farmacêutica, estoque, dispensação e cuidado assistencial em uma experiência segura e conectada.",
+  "start_url": "dashboard.php",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "launch_handler": { "client_mode": "navigate-existing" },
+  "handle_links": "preferred",
+  "prefer_related_applications": false,
+  "orientation": "any",
+  "background_color": "#f3f6f8",
+  "theme_color": "#0f2a44",
+  "categories": ["medical", "productivity", "business"],
+  "shortcuts": [
+    {
+      "name": "Painel operacional",
+      "short_name": "Painel",
+      "url": "dashboard.php",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Estoque de medicamentos",
+      "short_name": "Estoque",
+      "url": "medicamentos.php",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Pacientes acompanhados",
+      "short_name": "Pacientes",
+      "url": "pacientes.php",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

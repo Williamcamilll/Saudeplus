@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0f2a44">
+    <title>Sem conexão | Saúde+ Farmácia</title>
+    <link rel="icon" href="assets/favicon.svg">
+    <style>
+        :root {
+            color-scheme: light dark;
+            font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+            background: #eef4f6;
+            color: #102033;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            display: grid;
+            min-height: 100dvh;
+            margin: 0;
+            place-items: center;
+            padding: 24px;
+            background:
+                linear-gradient(rgba(31, 95, 139, 0.06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(31, 95, 139, 0.06) 1px, transparent 1px),
+                #eef4f6;
+            background-size: 44px 44px;
+        }
+
+        main {
+            display: grid;
+            width: min(460px, 100%);
+            gap: 18px;
+            padding: 28px;
+            border: 1px solid #d4e1e8;
+            border-radius: 8px;
+            background: #ffffff;
+            box-shadow: 0 24px 60px rgba(15, 42, 68, 0.14);
+        }
+
+        img {
+            width: 64px;
+            height: 64px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(1.6rem, 6vw, 2.2rem);
+            letter-spacing: 0;
+        }
+
+        p {
+            margin: 0;
+            color: #5d6b78;
+            line-height: 1.6;
+        }
+
+        button {
+            min-height: 46px;
+            border: 0;
+            border-radius: 6px;
+            background: #1f5f8b;
+            color: #ffffff;
+            font: inherit;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root,
+            body {
+                background-color: #071827;
+                color: #f7fbfd;
+            }
+
+            main {
+                border-color: #29465d;
+                background: #0d2438;
+            }
+
+            p {
+                color: #aebdca;
+            }
+        }
+    </style>
+</head>
+<body>
+<main>
+    <img src="assets/favicon.svg" alt="">
+    <h1>Conexão indisponível</h1>
+    <p>O banco central precisa de internet ou acesso à rede do servidor. Assim que a conexão voltar, tente novamente.</p>
+    <button type="button" onclick="location.reload()">Tentar novamente</button>
+</main>
+</body>
+</html>
